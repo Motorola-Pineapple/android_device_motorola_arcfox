@@ -504,6 +504,14 @@ product/priv-app/HotwordEnrollmentXGoogleHEXAGON_NARROWBAND/HotwordEnrollmentXGo
 system_ext/etc/permissions/com.android.hotwordenrollment.common.util.xml
 system_ext/framework/com.android.hotwordenrollment.common.util.jar
 
+# Properties (SKU)
+product/etc/motorola/props/hardware.sku.XT2451-1.prop 
+product/etc/motorola/props/hardware.sku.XT2451-2.prop
+product/etc/motorola/props/hardware.sku.XT2451-3.prop
+product/etc/motorola/props/hardware.sku.XT2451-5.prop
+product/etc/motorola/props/hardware.sku.XT2557-2.prop
+product/etc/motorola/props/hardware.sku.XT2557-3.prop
+
 # NFC Configs
 vendor/etc/libnfc-hal-st-felica.conf
 vendor/etc/libnfc-hal-st-uicc.conf
@@ -600,6 +608,8 @@ vendor/etc/sensors/als_comp_tf_cli_tm_dc_on.config
 vendor/etc/sensors/als_comp_tf_csot_c8.config
 vendor/etc/sensors/als_comp_tf_csot_c8_dc_on.config
 vendor/etc/sensors/sns_reg_config
+
+
 
 # Sensors - ALS panel compensation
 vendor/lib64/panel_als_comp_filter_arcfox.so
