@@ -22,6 +22,10 @@ include device/motorola/sm8650-common/BoardConfigCommon.mk
 # Bootloader
 TARGET_BOOTLOADER_BOARD_NAME := arcfox
 
+# Partitions
+BOARD_MOT_DP_GROUP_SIZE := 26611810304 # (BOARD_SUPER_PARTITION_SIZE - 4MB)
+BOARD_SUPER_PARTITION_SIZE := 26616004608
+
 # Recovery
 TARGET_RECOVERY_UI_MARGIN_HEIGHT := 90
 
