@@ -28,6 +28,9 @@ namespace_imports = [
 ]
 
 blob_fixups: blob_fixups_user_type = {
+    'vendor/bin/hw/android.hardware.biometrics.fingerprint-service.fpc': blob_fixup()
+        .replace_needed('android.hardware.biometrics.common-V3-ndk', 'android.hardware.biometrics.common-V4-ndk')
+        .replace_needed('android.hardware.biometrics.fingerprint-V3-ndk', 'android.hardware.biometrics.fingerprint-V4-ndk'),
 }
 
 extract_fns: extract_fns_user_type = {
