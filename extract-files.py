@@ -31,6 +31,8 @@ blob_fixups: blob_fixups_user_type = {
     'vendor/bin/hw/android.hardware.biometrics.fingerprint-service.fpc': blob_fixup()
         .replace_needed('android.hardware.biometrics.common-V3-ndk', 'android.hardware.biometrics.common-V4-ndk')
         .replace_needed('android.hardware.biometrics.fingerprint-V3-ndk', 'android.hardware.biometrics.fingerprint-V4-ndk'),
+    'vendor/lib64/libmot_chi_desktop_helper.so': blob_fixup()
+        .add_needed('libgui_buffer_shim_vendor.so'),
     'vendor/lib64/libcamera2ndk_vendor.so': blob_fixup()
         .replace_needed('android.frameworks.cameraservice.device-V1-ndk', 'android.frameworks.cameraservice.device-V3-ndk')
         .replace_needed('android.frameworks.cameraservice.service-V1-ndk', 'android.frameworks.cameraservice.service-V3-ndk'),
