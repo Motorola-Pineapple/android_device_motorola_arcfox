@@ -18,6 +18,42 @@
         <item></item>
     </string-array>
 
+    <!-- Device states, see vendor/etc/devicestate/device_state_configuration.xml -->
+    <integer-array name="config_foldedDeviceStates" translatable="false">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+        <item>3</item>
+    </integer-array>
+
+    <integer-array name="config_halfFoldedDeviceStates" translatable="false">
+        <item>4</item>
+    </integer-array>
+
+    <integer-array name="config_openDeviceStates" translatable="false">
+        <item>5</item>
+        <item>6</item>
+    </integer-array>
+
+    <integer-array name="config_deviceStatesOnWhichToWakeUp" translatable="false">
+        <item>1</item>
+        <item>2</item>
+        <item>3</item>
+        <item>4</item>
+        <item>5</item>
+        <item>6</item>
+    </integer-array>
+
+    <integer-array name="config_deviceStatesOnWhichToSleep" translatable="false">
+        <item>0</item>
+    </integer-array>
+
+    <!-- Let the user pick what happens to apps on fold -->
+    <bool name="config_fold_lock_behavior">true</bool>
+
+    <!-- The cover panel shows its own content -->
+    <bool name="config_localDisplaysMirrorContent">false</bool>
+
     <!-- The device capabilities for the eUICC -->
     <string-array name="config_telephonyEuiccDeviceCapabilities" translatable="false">
         <item>gsm,9</item>
