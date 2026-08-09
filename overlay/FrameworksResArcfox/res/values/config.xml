@@ -189,4 +189,7 @@
     <bool name="config_powerDecoupleAutoSuspendModeFromDisplay">true</bool>
     <bool name="config_powerDecoupleInteractiveModeFromDisplay">true</bool>
     <bool name="config_sustainedPerformanceModeSupported">true</bool>
+
+    <!-- Navigation bar -->
+    <bool name="config_showNavigationBar">true</bool>
 </resources>
