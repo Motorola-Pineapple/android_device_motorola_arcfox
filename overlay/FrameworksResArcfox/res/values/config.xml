@@ -48,8 +48,25 @@
         <item>0</item>
     </integer-array>
 
+    <!-- Device state to posture map: 1 closed, 2 half opened, 3 opened -->
+    <string-array name="config_device_state_postures" translatable="false">
+        <item>0:1</item>
+        <item>1:1</item>
+        <item>2:1</item>
+        <item>3:1</item>
+        <item>4:2</item>
+        <item>5:3</item>
+        <item>6:3</item>
+    </string-array>
+
+    <!-- The fold, as a horizontal line across the inner panel -->
+    <string name="config_display_features" translatable="false">fold-[0,1320,1080,1320]</string>
+
     <!-- Let the user pick what happens to apps on fold -->
     <bool name="config_fold_lock_behavior">true</bool>
+
+    <!-- Closing the lid puts the device to sleep -->
+    <bool name="config_lidControlsSleep">true</bool>
 
     <!-- The cover panel shows its own content -->
     <bool name="config_localDisplaysMirrorContent">false</bool>
