@@ -4,6 +4,20 @@
      SPDX-License-Identifier: Apache-2.0
 -->
 <resources>
+    <!-- Display cutout of the inner panel -->
+    <string name="config_mainBuiltInDisplayCutout" translatable="false">M -45,0 L 45,0 L 45,108 L -45,108 Z</string>
+
+    <!-- Per-display cutouts: inner panel, then cover panel -->
+    <string-array name="config_displayUniqueIdArray" translatable="false">
+        <item>local:4630947043778501763</item>
+        <item>local:4630947043778501764</item>
+    </string-array>
+
+    <string-array name="config_displayCutoutPathArray" translatable="false">
+        <item>@string/config_mainBuiltInDisplayCutout</item>
+        <item></item>
+    </string-array>
+
     <!-- The device capabilities for the eUICC -->
     <string-array name="config_telephonyEuiccDeviceCapabilities" translatable="false">
         <item>gsm,9</item>
