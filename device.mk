@@ -20,6 +20,7 @@ PRODUCT_AAPT_PREF_CONFIG := 400dpi
 PRODUCT_AAPT_PREBUILT_DPI := xxxhdpi xxhdpi xhdpi hdpi
 
 # Boot animation
+$(call soong_config_set_bool,bootanimation,multidisplay,true)
 TARGET_SCREEN_HEIGHT := 2640
 TARGET_SCREEN_WIDTH := 1080
 
