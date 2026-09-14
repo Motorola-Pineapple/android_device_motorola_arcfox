@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <!-- Cover panel: keep the lock screen indication and lock icon above the camera block -->
+    <dimen name="keyguard_indication_margin_bottom">143dp</dimen>
+    <dimen name="lock_icon_margin_bottom">179dp</dimen>
+</resources>
