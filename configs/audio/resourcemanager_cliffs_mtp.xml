@@ -231,12 +231,6 @@
                 </custom-config>
             </usecase>
             <usecase>
-                <name>PAL_STREAM_VOICE_CALL_RECORD_ASR</name>
-                <bit_width>16</bit_width>
-                <channels>3</channels>
-                <snd_device_name>handset-tmic</snd_device_name>
-            </usecase>
-            <usecase>
                 <name>PAL_STREAM_ULTRA_LOW_LATENCY</name>
                 <custom-config key="dual-mic">
                     <channels>2</channels>
@@ -382,12 +376,6 @@
                 </custom-config>
             </usecase>
             <usecase>
-                <name>PAL_STREAM_VOICE_CALL_RECORD_ASR</name>
-                <bit_width>16</bit_width>
-                <channels>3</channels>
-                <snd_device_name>speaker-tmic</snd_device_name>
-            </usecase>
-            <usecase>
                 <name>PAL_STREAM_LOOPBACK</name>
             </usecase>
             <usecase>
@@ -488,9 +476,6 @@
                 <name>PAL_STREAM_VOIP_TX</name>
             </usecase>
             <usecase>
-                <name>PAL_STREAM_VOICE_CALL_RECORD_ASR</name>
-            </usecase>
-            <usecase>
                 <name>PAL_STREAM_VOICE_CALL</name>
                 <priority>1</priority>
             </usecase>
@@ -572,9 +557,6 @@
                 <priority>1</priority>
                 <sidetone_mode>HW</sidetone_mode>
                 <ec_enable>1</ec_enable>
-            </usecase>
-            <usecase>
-                <name>PAL_STREAM_VOICE_CALL_RECORD_ASR</name>
             </usecase>
             <usecase>
                 <name>PAL_STREAM_ULTRA_LOW_LATENCY</name>
@@ -662,9 +644,6 @@
             <usecase>
                 <name>PAL_STREAM_VOICE_CALL</name>
                 <priority>1</priority>
-            </usecase>
-            <usecase>
-                <name>PAL_STREAM_VOICE_CALL_RECORD_ASR</name>
             </usecase>
             <usecase>
                 <name>PAL_STREAM_ULTRA_LOW_LATENCY</name>
