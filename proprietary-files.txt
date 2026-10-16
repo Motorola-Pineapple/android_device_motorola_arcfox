@@ -222,6 +222,7 @@ vendor/lib64/vendor.qti.hardware.camera.offlinecamera-service-impl.so
 vendor/lib64/vendor.qti.hardware.camera.postproc@1.0-service-impl.so
 
 # Camera - Arcsoft
+vendor/etc/vintf/manifest/vendor.arcsoft.hardware.camera.postproc.xml
 vendor/lib64/camera/arcsoft_dc_calibration_u.bin
 vendor/lib64/libarc.ion.so
 vendor/lib64/libarcsoft_chi_utils.so
