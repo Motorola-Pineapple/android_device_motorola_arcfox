@@ -1,0 +1,127 @@
+# This is for Moto arc device init rc file
+
+import /vendor/etc/init/hw/init.vendor.st21nfc.rc
+
+on early-boot
+    chown system system /dev/goodix_fp
+    chmod 0664 /dev/goodix_fp
+    mkdir /data/vendor/gf_data 0770 system system
+    mkdir /mnt/vendor/persist/goodix 0770 system system
+    # Permission for Health Storage HAL
+    chown system system /sys/devices/platform/soc/1d84000.ufshc/ufshid/trigger
+    chown system system /sys/devices/platform/soc/1d84000.ufshc/ufshid/color
+
+    chmod 0775  /mnt/vendor/persist/sensors
+    chown system system /mnt/vendor/persist/sensors/als_mpc_rawdata
+    chmod 0664 /mnt/vendor/persist/sensors/als_mpc_rawdata
+    chmod 0644 /mnt/vendor/persist/sensors/registry/registry/mxm1120_0.json.mxm1120_0_platform.fac_cal
+# change permission of backlight brightness for tcmd daemon
+    chmod 664 /sys/class/backlight/panel1-backlight/brightness
+
+    # for ghost log capture
+    chmod 0444 /dev/tp_tools
+
+    # Disable bluetooth trigger kernel panic
+    setprop persist.vendor.service.bdroid.ssrlvl 3
+
+    write /sys/kernel/cnss/recovery 1
+
+on boot
+    # Camera CCI device permissions
+    chmod 0660 /dev/cci_intf
+    chown system camera /dev/cci_intf
+
+    # Touch game mode control
+    chown system system /sys/class/touchscreen/primary/rotate
+    chmod 0660 /sys/class/touchscreen/primary/rotate
+    chown system system /sys/class/touchscreen/primary/interpolation
+    chmod 0660 /sys/class/touchscreen/primary/interpolation
+    chown system system /sys/class/touchscreen/primary/edge
+    chmod 0660 /sys/class/touchscreen/primary/edge
+    chown system system /sys/class/touchscreen/primary/sensitivity
+    chmod 0660 /sys/class/touchscreen/primary/sensitivity
+    chown system system /sys/class/touchscreen/primary/gesture
+    chmod 0660 /sys/class/touchscreen/primary/gesture
+    chown system system /sys/class/touchscreen/secondary/gesture
+    chmod 0660 /sys/class/touchscreen/secondary/gesture
+    chown system system /sys/class/touchscreen/primary/sample
+    chmod 0660 /sys/class/touchscreen/primary/sample
+    chown system system /sys/class/touchscreen/primary/log_trigger
+    chmod 0660 /sys/class/touchscreen/primary/log_trigger
+    chown system system /sys/class/touchscreen/secondary/stowed
+    chmod 0660 /sys/class/touchscreen/secondary/stowed
+    chown system system /sys/class/touchscreen/secondary/pocket_mode
+    chmod 0660 /sys/class/touchscreen/secondary/pocket_mode
+
+    #bluetooth sar
+    write /data/vendor/radio/bluetooth_sar disable
+    chmod 0644 /data/vendor/radio/bluetooth_sar
+    chown radio /data/vendor/radio/bluetooth_sar
+
+    # for eSE provisioning
+    setprop ro.vendor.oem.device ${ro.product.vendor.device}
+    setprop ro.vendor.oem.name ${ro.product.vendor.name}
+    setprop ro.vendor.oem.model ${ro.product.vendor.model}
+    setprop ro.vendor.oem.brand ${ro.product.vendor.brand}
+    setprop ro.vendor.oem.manufacturer ${ro.product.vendor.manufacturer}
+    setprop ro.vendor.oem.serialno ${ro.serialno}
+
+    # Set cores group
+    setprop ro.vendor.cpu_topology 0-2,3-6,7
+
+on property:ro.bootmode=mot-factory
+    write /sys/class/leds/charging/brightness 10
+
+on property:ro.carrier=tmo
+    setprop persist.vendor.audio.use_case.extend tmo
+
+on property:ro.boot.radio=JPN
+    setprop ro.boot.strongbox_support false
+
+on property:sys.boot_completed=1
+    # Set adaptive charging perms for HAL
+    chown system system /sys/module/qpnp_adaptive_charge/parameters/upper_limit
+    chown system system /sys/module/qpnp_adaptive_charge/parameters/lower_limit
+
+#Override fwpath string when wpa_supplicant server was killed
+on property:vendor.wifi.station=true
+    write /sys/module/qca_cld3_kiwi_v2/parameters/sar_sta enabled
+
+on property:vendor.wifi.station=false
+    write /sys/module/qca_cld3_kiwi_v2/parameters/sar_sta disabled
+
+on property:vendor.wifi.tethering=false
+    write /sys/module/qca_cld3_kiwi_v2/parameters/sar_mhs disabled
+
+on property:vendor.wifi.tethering=true
+    write /sys/module/qca_cld3_kiwi_v2/parameters/sar_mhs enabled
+
+on property:vendor.bluetooth.sar_state=connect
+    write /data/vendor/radio/bluetooth_sar connect
+
+on property:vendor.bluetooth.sar_state=disconnect
+    write /data/vendor/radio/bluetooth_sar disconnect
+
+#update the high watermark by set efk value
+on property:vendor.post_boot.parsed=1
+    setprop sys.sysctl.extra_free_kbytes ${sys.sysctl.extra_free_kbytes}
+
+on property:vendor.usb.headset_reset=2
+    write /sys/bus/platform/devices/${ro.boot.usb.dwc3_msm:-a600000.ssusb}/mode none
+
+on property:vendor.usb.headset_reset=0
+    wait /sys/bus/platform/devices/${ro.boot.usb.dwc3_msm:-a600000.ssusb}/headset_reset_delay 2
+    write /sys/bus/platform/devices/${ro.boot.usb.dwc3_msm:-a600000.ssusb}/mode host
+
+on property:sys.usb.current_limit=1
+    write /sys/class/power_supply/battery/device/force_charger_suspend 1
+
+on property:sys.usb.current_limit=0
+   write /sys/class/power_supply/battery/device/force_charger_suspend 0
+
+# dynamic update vsync property
+on property:sys.display.pluggable_vsync_prioritized=1
+    setprop vendor.display.pluggable_vsync_prioritized 1
+
+on property:sys.display.pluggable_vsync_prioritized=0
+    setprop vendor.display.pluggable_vsync_prioritized 0
