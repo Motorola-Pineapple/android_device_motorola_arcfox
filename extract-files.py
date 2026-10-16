@@ -139,6 +139,7 @@ blob_fixups: blob_fixups_user_type = {
         'vendor/lib64/vendor.qti.hardware.camera.postproc@1.0-service-impl.so',
         'vendor/lib64/vendor.qti.hardware.camera.offlinecamera-service-impl.so',
         'vendor/lib64/libcamerapostproc.so',
+        'vendor/lib64/libarccamerapostproc_aidl.so',
     ): blob_fixup()
         .replace_needed('android.hardware.graphics.allocator-V1-ndk', 'android.hardware.graphics.allocator-V2-ndk'),
 }

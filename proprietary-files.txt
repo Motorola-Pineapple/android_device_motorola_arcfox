@@ -30,16 +30,19 @@ vendor/etc/acdbdata/haptics_data/tick.pcm
 system_ext/lib64/vendor.qti.hardware.seccam@1.0.so
 vendor/bin/hw/vendor.qti.camera.provider-service_64
 vendor/etc/init/vendor.qti.camera.provider-service_64.rc
+vendor/etc/vintf/manifest/vendor.qti.camera.aon-impl.xml
+vendor/etc/vintf/manifest/vendor.qti.camera.offlinecamera-impl.xml
+vendor/etc/vintf/manifest/vendor.qti.camera.postproc-impl.xml
+vendor/etc/vintf/manifest/vendor.qti.camera.provider.xml
+vendor/lib64/camera/bitmlconfig.bin
+vendor/lib64/camera/bitmlconfig_sm8635.bin
 vendor/lib64/camera/fdconfigpreview.bin
 vendor/lib64/camera/fdconfigpreviewlite.bin
 vendor/lib64/camera/fdconfigvideo.bin
 vendor/lib64/camera/fdconfigvideolite.bin
 vendor/lib64/hw/camera.qcom.sm8650.so
-vendor/lib64/libisphwsetting.so
 vendor/lib64/hw/camera.qcom.so
-vendor/lib64/com.qti.camx.chiiqutils.so
 vendor/lib64/hw/com.qti.chi.offline.so
-vendor/lib64/liba2d_helper.so
 vendor/lib64/hw/com.qti.chi.override.so
 vendor/lib64/bm3b68v04s12n52.bin
 vendor/lib64/bm3b68v04s12n53.bin
@@ -141,6 +144,7 @@ vendor/lib64/bm4a73v08s12n59.bin
 vendor/lib64/bm4a73v08s12n60.bin
 vendor/lib64/bm4a73v08s12n61.bin
 vendor/lib64/bm4a73v08s12n62.bin
+vendor/lib64/com.qti.camx.chiiqutils.so
 vendor/lib64/com.qti.chiusecaseselector.so
 vendor/lib64/com.qti.qseeaon.so
 vendor/lib64/com.qti.qseeutils.so
@@ -159,9 +163,11 @@ vendor/lib64/libDxHdcp_ext.so
 vendor/lib64/libSNPE.so
 vendor/lib64/libSnpeHtpPrepare.so
 vendor/lib64/libSnpeHtpV73Stub.so
+vendor/lib64/liba2d_helper.so
 vendor/lib64/libaidenoiser.so
 vendor/lib64/libaidenoiserv2.so
 vendor/lib64/libanc_supervq.so
+vendor/lib64/libarccamerapostproc_aidl.so
 vendor/lib64/libbitmlengine.so
 vendor/lib64/libbitmlenginev2.so
 vendor/lib64/libc++_shared.so
@@ -179,6 +185,7 @@ vendor/lib64/libhme.so
 vendor/lib64/libipebpsstriping.so
 vendor/lib64/libipebpsstriping170.so
 vendor/lib64/libipebpsstriping480.so
+vendor/lib64/libisphwsetting.so
 vendor/lib64/libjpege.so
 vendor/lib64/libmctfengine_stub.so
 vendor/lib64/libmfGhostDetection.so
@@ -215,6 +222,8 @@ vendor/lib64/vendor.qti.hardware.camera.offlinecamera-service-impl.so
 vendor/lib64/vendor.qti.hardware.camera.postproc@1.0-service-impl.so
 
 # Camera - Arcsoft
+vendor/lib64/camera/arcsoft_dc_calibration_u.bin
+vendor/lib64/libarc.ion.so
 vendor/lib64/libarcsoft_chi_utils.so
 vendor/lib64/libarcsoft_dual_sat.so
 vendor/lib64/libarcsoft_dual_zoomtranslator.so
@@ -231,7 +240,6 @@ vendor/lib64/libarcsoft_turbo_hdr_raw_portrait.so
 vendor/lib64/libarcsoft_turbo_motion_capture_raw.so
 vendor/lib64/libarcsoftpostprocservice.so
 vendor/lib64/vendor.arcsoft.hardware.camera.postproc-V2-ndk.so
-vendor/lib64/libarc.ion.so
 
 # Camera - CamX
 vendor/lib64/camx.device-impl.so
