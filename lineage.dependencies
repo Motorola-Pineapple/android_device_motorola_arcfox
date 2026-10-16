@@ -1,0 +1,10 @@
+[
+  {
+    "repository": "android_device_motorola_arcfox-kernel",
+    "target_path": "device/motorola/arcfox-kernel"
+  },
+  {
+    "repository": "android_device_motorola_sm8650-common",
+    "target_path": "device/motorola/sm8650-common"
+  }
+]
