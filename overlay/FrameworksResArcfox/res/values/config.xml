@@ -215,4 +215,32 @@
     <integer name="config_defaultMediaVibrationIntensity">3</integer>
     <integer name="config_defaultNotificationVibrationIntensity">3</integer>
     <integer name="config_defaultRingVibrationIntensity">3</integer>
+
+
+    <!-- Telephony -->
+    <bool name="config_hotswapCapable">true</bool>
+    <bool name="config_speed_up_audio_on_mt_calls">true</bool>
+    <bool name="config_switch_phone_on_voice_reg_state_change">false</bool>
+    <bool name="skip_restoring_network_selection">true</bool>
+
+    <string-array name="config_mobile_tcp_buffers" translatable="false">
+        <item>5gnr:2097152,6291456,16777216,512000,2097152,8388608</item>
+        <item>lte:2097152,4194304,8388608,262144,524288,1048576</item>
+        <item>lte_ca:4096,6291456,12582912,4096,1048576,2097152</item>
+        <item>umts:4094,87380,1220608,4096,16384,1220608</item>
+        <item>hspa:4094,87380,1220608,4096,16384,1220608</item>
+        <item>hsupa:4094,87380,1220608,4096,16384,1220608</item>
+        <item>hsdpa:4094,87380,1220608,4096,16384,1220608</item>
+        <item>hspap:4094,87380,1220608,4096,16384,1220608</item>
+        <item>edge:4093,26280,35040,4096,16384,35040</item>
+        <item>gprs:4092,8760,11680,4096,8760,11680</item>
+        <item>evdo:4094,87380,524288,4096,16384,262144</item>
+    </string-array>
+
+    <string name="config_mms_user_agent" translatable="false">motorolarazr50ultra</string>
+    <string name="config_mms_user_agent_profile_url" translatable="false">http://uaprof.motorola.com/phoneconfig/motov1/Profile/motov1.rdf</string>
+
+    <!-- Misc -->
+    <integer name="config_bluetooth_operating_voltage_mv">3300</integer>
+    <integer name="config_extraFreeKbytesAdjust">51200</integer>
 </resources>
