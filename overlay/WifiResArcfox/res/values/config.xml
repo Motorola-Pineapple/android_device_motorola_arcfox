@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <bool name="config_wifiSaeH2eSupported">true</bool>
+    <bool name="config_wifi_fast_bss_transition_enabled">true</bool>
+    <bool name="config_wifi_revert_country_code_on_cellular_loss">true</bool>
+    <bool name="config_wifiMultiStaNetworkSwitchingMakeBeforeBreakEnabled">true</bool>
+
+    <!-- SoftAP -->
+    <bool name="config_wifiSoftapIeee80211axSupported">true</bool>
+    <bool name="config_wifiSoftapHeSuBeamformeeSupported">true</bool>
+    <bool name="config_wifiSoftapHeSuBeamformerSupported">true</bool>
+    <string name="config_wifiSoftap5gChannelList" translatable="false">36-161</string>
+
+    <!-- RSSI thresholds for the wifi score -->
+    <integer name="config_wifi_framework_wifi_score_bad_rssi_threshold_24GHz">-78</integer>
+    <integer name="config_wifi_framework_wifi_score_bad_rssi_threshold_5GHz">-78</integer>
+    <integer name="config_wifi_framework_wifi_score_entry_rssi_threshold_24GHz">-76</integer>
+    <integer name="config_wifi_framework_wifi_score_entry_rssi_threshold_5GHz">-76</integer>
+
+    <string name="config_wifi_tcp_buffers" translatable="false">524288,2097152,4194304,262144,524288,1048576</string>
+
+    <!-- Device names -->
+    <string name="config_wifiP2pDeviceNamePrefix" translatable="false">razr 50 ultra_</string>
+    <string name="wifi_tether_configure_ssid_default" translatable="false">razr 50 ultra</string>
+</resources>
