@@ -521,6 +521,11 @@ system_ext/etc/permissions/com.android.hotwordenrollment.common.util.xml
 system_ext/framework/com.android.hotwordenrollment.common.util.jar
 
 # NFC Configs
+vendor/etc/libnfc-hal-st-felica.conf
+vendor/etc/libnfc-hal-st-uicc.conf
+vendor/etc/libnfc-hal-st.conf
+vendor/etc/libnfc-nci-st-felica.conf
+vendor/etc/libnfc-nci-st.conf:product/etc/libnfc-nci.conf
 vendor/etc/st54l_conf_12594.txt
 vendor/etc/st54l_conf_ds.txt
 vendor/etc/st54l_conf_felica_ds.txt
