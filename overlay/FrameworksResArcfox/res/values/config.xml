@@ -166,4 +166,9 @@
     <item name="config_screenBrightnessSettingMaximumFloat" format="float" type="dimen">1.0</item>
     <item name="config_screenBrightnessSettingDefaultFloat" format="float" type="dimen">0.38189</item>
     <item name="config_screenBrightnessDimFloat" format="float" type="dimen">0.026507</item>
+
+
+    <!-- Refresh rate -->
+    <integer name="config_defaultPeakRefreshRate">120</integer>
+    <integer name="config_defaultRefreshRate">0</integer>
 </resources>
