@@ -470,6 +470,9 @@ vendor/etc/thermal-engine.conf
 vendor/firmware/cps4041.bin
 vendor/firmware/cps4041_2nd.bin
 
+# Device state
+vendor/etc/devicestate/device_state_configuration.xml
+
 # Display calibration data
 vendor/etc/display/qdcm_calib_data_mipi_mot_cmd_csot_1080p_dsc_667.json
 vendor/etc/display/qdcm_calib_data_mipi_mot_cmd_csot_1080p_dsc_667_25.json
