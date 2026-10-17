@@ -54,7 +54,8 @@ PRODUCT_PACKAGES += \
 PRODUCT_PACKAGES += \
     FrameworksResArcfox \
     SettingsProviderResArcfox \
-    SystemUIResArcfox
+    SystemUIResArcfox \
+    WifiResArcfox
 
 # Screen
 TARGET_SCREEN_DENSITY := 420
