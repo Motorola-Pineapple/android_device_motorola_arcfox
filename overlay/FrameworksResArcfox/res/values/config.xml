@@ -180,4 +180,13 @@
     <!-- Picture-in-picture aspect ratios -->
     <item name="config_pictureInPictureMinAspectRatio" format="float" type="dimen">0.409</item>
     <item name="config_pictureInPictureMaxAspectRatio" format="float" type="dimen">2.444</item>
+
+    <!-- Doze -->
+    <bool name="config_dozeAlwaysOnDisplayAvailable">true</bool>
+    <bool name="config_dozeAlwaysOnEnabled">false</bool>
+
+    <!-- Power -->
+    <bool name="config_powerDecoupleAutoSuspendModeFromDisplay">true</bool>
+    <bool name="config_powerDecoupleInteractiveModeFromDisplay">true</bool>
+    <bool name="config_sustainedPerformanceModeSupported">true</bool>
 </resources>
