@@ -32,9 +32,17 @@ PRODUCT_COPY_FILES += \
 TARGET_SCREEN_HEIGHT := 2640
 TARGET_SCREEN_WIDTH := 1080
 
+# eUICC
+PRODUCT_COPY_FILES += \
+    frameworks/native/data/etc/android.hardware.telephony.euicc.mep.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/permissions/android.hardware.telephony.euicc.mep.xml
+
 # Init
 PRODUCT_PACKAGES += \
     init.mmi.overlay.rc
+
+# Overlay
+PRODUCT_PACKAGES += \
+    FrameworksResArcfox
 
 # Screen
 TARGET_SCREEN_DENSITY := 420
