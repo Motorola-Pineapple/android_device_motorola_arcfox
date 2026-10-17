@@ -42,6 +42,10 @@ PRODUCT_COPY_FILES += \
 PRODUCT_COPY_FILES += \
     frameworks/native/data/etc/android.hardware.telephony.euicc.mep.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/permissions/android.hardware.telephony.euicc.mep.xml
 
+# Flip calls
+PRODUCT_PACKAGES += \
+    ArcfoxFlipCalls
+
 # Init
 PRODUCT_PACKAGES += \
     init.mmi.overlay.rc
