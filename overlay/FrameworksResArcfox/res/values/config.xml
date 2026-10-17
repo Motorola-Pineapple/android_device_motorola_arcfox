@@ -183,4 +183,15 @@
     <!-- Picture-in-picture aspect ratios -->
     <item name="config_pictureInPictureMinAspectRatio" format="float" type="dimen">0.409</item>
     <item name="config_pictureInPictureMaxAspectRatio" format="float" type="dimen">2.444</item>
+
+
+    <!-- IMS -->
+    <bool name="config_carrier_volte_available">true</bool>
+    <bool name="config_device_volte_available">true</bool>
+    <bool name="config_device_vt_available">true</bool>
+    <bool name="config_device_wfc_ims_available">true</bool>
+
+    <string name="config_qualified_networks_service_package" translatable="false">vendor.qti.iwlan</string>
+    <string name="config_wlan_data_service_package" translatable="false">vendor.qti.iwlan</string>
+    <string name="config_wlan_network_service_package" translatable="false">vendor.qti.iwlan</string>
 </resources>
