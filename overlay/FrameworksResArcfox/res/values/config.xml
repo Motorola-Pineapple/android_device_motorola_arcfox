@@ -171,4 +171,16 @@
     <!-- Refresh rate -->
     <integer name="config_defaultPeakRefreshRate">120</integer>
     <integer name="config_defaultRefreshRate">0</integer>
+
+
+    <!-- Rounded corners and status bar -->
+    <dimen name="rounded_corner_radius">103px</dimen>
+    <dimen name="status_bar_height_portrait">32.6dp</dimen>
+    <dimen name="status_bar_height_landscape">28dp</dimen>
+
+    <dimen name="config_dialogCornerRadius">24dp</dimen>
+
+    <!-- Picture-in-picture aspect ratios -->
+    <item name="config_pictureInPictureMinAspectRatio" format="float" type="dimen">0.409</item>
+    <item name="config_pictureInPictureMaxAspectRatio" format="float" type="dimen">2.444</item>
 </resources>
