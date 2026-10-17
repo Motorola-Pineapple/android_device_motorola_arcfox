@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <bool name="def_lock_screen_show_qr_code_scanner">false</bool>
+    <bool name="def_mobile_data_always_on">false</bool>
+    <bool name="def_screen_brightness_automatic_mode">true</bool>
+    <bool name="def_sound_effects_enabled">false</bool>
+</resources>

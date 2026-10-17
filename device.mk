@@ -49,6 +49,7 @@ PRODUCT_PACKAGES += \
 # Overlay
 PRODUCT_PACKAGES += \
     FrameworksResArcfox \
+    SettingsProviderResArcfox \
     SystemUIResArcfox
 
 # Screen
