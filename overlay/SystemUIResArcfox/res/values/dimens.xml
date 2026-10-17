@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <!-- Keyguard -->
+    <dimen name="keyguard_indication_margin_bottom">16dp</dimen>
+
+    <!-- Navigation bar -->
+    <dimen name="navigation_bar_deadzone_size">0dp</dimen>
+    <dimen name="navigation_bar_deadzone_size_max">0dp</dimen>
+
+    <!-- Side fingerprint sensor on the power key -->
+    <dimen name="physical_power_button_center_screen_location_y">960px</dimen>
+
+    <!-- Rounded corners -->
+    <dimen name="rounded_corner_content_padding">27px</dimen>
+</resources>

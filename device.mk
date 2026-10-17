@@ -52,7 +52,8 @@ PRODUCT_PACKAGES += \
 
 # Overlay
 PRODUCT_PACKAGES += \
-    FrameworksResArcfox
+    FrameworksResArcfox \
+    SystemUIResArcfox
 
 # Screen
 TARGET_SCREEN_DENSITY := 420
