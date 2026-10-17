@@ -54,6 +54,7 @@ PRODUCT_PACKAGES += \
 PRODUCT_PACKAGES += \
     FrameworksResArcfox \
     SettingsProviderResArcfox \
+    SettingsResArcfox \
     SystemUIResArcfox \
     WifiResArcfox
 
