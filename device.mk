@@ -67,6 +67,10 @@ TARGET_SCREEN_DENSITY := 420
 PRODUCT_COPY_FILES += \
     frameworks/native/data/etc/android.hardware.sensor.hinge_angle.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.sensor.hinge_angle.xml
 
+PRODUCT_VENDOR_PROPERTIES += \
+    ro.vendor.sensors.back_light_compensate=true \
+    ro.vendor.sensors.front_light_compensate=true
+
 # Soong namespaces
 PRODUCT_SOONG_NAMESPACES += $(LOCAL_PATH)
 

@@ -614,9 +614,15 @@ vendor/etc/sensors/als_comp_config.xml
 vendor/etc/sensors/als_comp_config_cli.xml
 vendor/etc/sensors/als_comp_tf_cli_csot_c8.config
 vendor/etc/sensors/als_comp_tf_cli_csot_c8_dc_on.config
+vendor/etc/sensors/als_comp_tf_cli_tm.config
+vendor/etc/sensors/als_comp_tf_cli_tm_dc_on.config
 vendor/etc/sensors/als_comp_tf_csot_c8.config
 vendor/etc/sensors/als_comp_tf_csot_c8_dc_on.config
 vendor/etc/sensors/sns_reg_config
+
+# Sensors - ALS panel compensation
+vendor/lib64/panel_als_comp_filter_arcfox.so
+vendor/lib64/panel_als_comp_filter_arcfox_cli.so
 
 # Touchscreen Firmware
 vendor/firmware/csot01_gdx_cfg_group.bin
