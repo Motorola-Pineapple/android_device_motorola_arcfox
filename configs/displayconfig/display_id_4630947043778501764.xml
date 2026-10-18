@@ -5,8 +5,6 @@
 -->
 <displayConfiguration>
     <name>Outer Display</name>
-    <autoBrightness enabled="true">
-    </autoBrightness>
     <densityMapping>
         <density>
             <width>1080</width>
@@ -14,4 +12,10 @@
             <density>360</density>
         </density>
     </densityMapping>
+    <autoBrightness enabled="true">
+    </autoBrightness>
+    <!-- Outer ALS -->
+    <lightSensor>
+        <type>com.motorola.sensor.alternate_light</type>
+    </lightSensor>
 </displayConfiguration>
