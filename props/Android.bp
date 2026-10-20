@@ -1,0 +1,40 @@
+//
+// SPDX-FileCopyrightText: The LineageOS Project
+// SPDX-License-Identifier: Apache-2.0
+//
+
+prebuilt_etc {
+    name: "hardware.sku.XT2451-1.prop",
+    src: "hardware.sku.XT2451-1.prop",
+    product_specific: true,
+}
+
+prebuilt_etc {
+    name: "hardware.sku.XT2451-2.prop",
+    src: "hardware.sku.XT2451-2.prop",
+    product_specific: true,
+}
+
+prebuilt_etc {
+    name: "hardware.sku.XT2451-3.prop",
+    src: "hardware.sku.XT2451-3.prop",
+    product_specific: true,
+}
+
+prebuilt_etc {
+    name: "hardware.sku.XT2451-5.prop",
+    src: "hardware.sku.XT2451-5.prop",
+    product_specific: true,
+}
+
+prebuilt_etc {
+    name: "hardware.sku.XT2557-2.prop",
+    src: "hardware.sku.XT2557-2.prop",
+    product_specific: true,
+}
+
+prebuilt_etc {
+    name: "hardware.sku.XT2557-3.prop",
+    src: "hardware.sku.XT2557-3.prop",
+    product_specific: true,
+}

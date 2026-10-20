@@ -71,6 +71,15 @@ PRODUCT_VENDOR_PROPERTIES += \
     ro.vendor.sensors.back_light_compensate=true \
     ro.vendor.sensors.front_light_compensate=true
 
+# Properties
+PRODUCT_PACKAGES += \
+    hardware.sku.XT2451-1.prop \
+    hardware.sku.XT2451-2.prop \
+    hardware.sku.XT2451-3.prop \
+    hardware.sku.XT2451-5.prop \
+    hardware.sku.XT2557-2.prop \
+    hardware.sku.XT2557-3.prop
+
 # Soong namespaces
 PRODUCT_SOONG_NAMESPACES += $(LOCAL_PATH)
 

@@ -1,0 +1,11 @@
+ro.product.product.name.suffix=u
+ro.system_ext.product.name.suffix=25
+ro.product.name.canonical=arcfox25
+ro.product.product.model=motorola razr plus 2025
+ro.vendor.product.display=motorola razr+ 2025
+ro.mot.sku.year=NA-2025
+ro.quick_start.device_id=arcfox_gu25
+ro.vendor.radio.imei.sv=13
+ro.gms.dck.se_capability=1
+ro.gms.dck.eligible_wcc=1
+persist.sys.ramboost_pro_full=true
