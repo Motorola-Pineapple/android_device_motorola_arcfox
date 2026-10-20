@@ -36,6 +36,11 @@ BOARD_VENDOR_SEPOLICY_DIRS += $(DEVICE_PATH)/sepolicy/vendor
 BOOT_SECURITY_PATCH := 2025-09-01
 VENDOR_SECURITY_PATCH := $(BOOT_SECURITY_PATCH)
 
+# VINTF
+ODM_MANIFEST_SKUS := dne dnej dnep ne nep
+$(foreach sku, $(ODM_MANIFEST_SKUS), \
+    $(eval ODM_MANIFEST_$(call to-upper,$(sku))_FILES := $(DEVICE_PATH)/configs/vintf/manifest_$(sku).xml))
+
 # Verified Boot
 BOARD_AVB_ROLLBACK_INDEX := 16
 BOARD_AVB_VBMETA_SYSTEM_ROLLBACK_INDEX := 16
