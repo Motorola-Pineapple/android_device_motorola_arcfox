@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <!-- Cover panel: like stock, fit three rows of tiles above the footer -->
+    <integer name="quick_settings_max_rows">3</integer>
+    <integer name="quick_settings_paginated_grid_num_rows">3</integer>
+</resources>
