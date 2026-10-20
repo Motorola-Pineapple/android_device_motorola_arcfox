@@ -17,8 +17,7 @@
     <!-- Rounded corners -->
     <dimen name="rounded_corner_content_padding">27px</dimen>
 
-    <!-- The status bar is as tall as the punch hole (108px), not status_bar_height.
-         Size the shade header the same so the clock and icons don't jump on pull down. -->
-    <dimen name="qs_header_height">108px</dimen>
-    <dimen name="qs_header_row_min_height">108px</dimen>
+    <!-- QQS tiles go below the taller of this and the status bar. Without a cutout
+         in the way, the status bar follows status_bar_height_default. -->
+    <dimen name="large_screen_shade_header_height">28dp</dimen>
 </resources>
