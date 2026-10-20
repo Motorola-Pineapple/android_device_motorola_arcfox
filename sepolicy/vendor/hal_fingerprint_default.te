@@ -1,0 +1,3 @@
+add_service(hal_fingerprint_default, vendor_hal_moto_fingerprint_service)
+
+allow hal_fingerprint_default vendor_sysfs_devicetree_soc:dir search;

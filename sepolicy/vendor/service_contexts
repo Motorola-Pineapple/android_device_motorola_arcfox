@@ -1,1 +1,5 @@
-vendor.arcsoft.hardware.camera.postproc.IPostProcService/default    u:object_r:vendor_hal_arcsoftpp_service:s0
+com.motorola.hardware.biometric.fingerprint.IMotoCaptiveSensorTest/default    u:object_r:vendor_hal_moto_fingerprint_service:s0
+com.motorola.hardware.biometric.fingerprint.IMotoFingerPrint/default          u:object_r:vendor_hal_moto_fingerprint_service:s0
+com.motorola.hardware.biometric.fingerprint.IMotoFodSensorTest/default        u:object_r:vendor_hal_moto_fingerprint_service:s0
+com.motorola.hardware.biometric.fingerprint.IMotoFpsNavigate/default          u:object_r:vendor_hal_moto_fingerprint_service:s0
+vendor.arcsoft.hardware.camera.postproc.IPostProcService/default              u:object_r:vendor_hal_arcsoftpp_service:s0

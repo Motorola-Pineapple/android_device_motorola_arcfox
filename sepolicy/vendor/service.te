@@ -1,1 +1,2 @@
 type vendor_hal_arcsoftpp_service, hal_service_type, service_manager_type;
+type vendor_hal_moto_fingerprint_service, hal_service_type, protected_service, service_manager_type;
