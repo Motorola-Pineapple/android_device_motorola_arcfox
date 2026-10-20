@@ -260,12 +260,6 @@ on property:vendor.bluetooth.sar_state=connect
 on property:vendor.bluetooth.sar_state=disconnect
     write /data/vendor/radio/bluetooth_sar disconnect
 
-on property:persist.mot_bt.sar_state=connect
-    write /data/vendor/radio/bluetooth_sar connect
-
-on property:persist.mot_bt.sar_state=disconnect
-    write /data/vendor/radio/bluetooth_sar disconnect
-
 #update the high watermark by set efk value
 on property:vendor.post_boot.parsed=1
     setprop sys.sysctl.extra_free_kbytes ${sys.sysctl.extra_free_kbytes}
