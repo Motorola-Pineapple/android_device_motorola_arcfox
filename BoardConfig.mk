@@ -40,6 +40,7 @@ BOOT_SECURITY_PATCH := 2025-09-01
 VENDOR_SECURITY_PATCH := $(BOOT_SECURITY_PATCH)
 
 # VINTF
+DEVICE_FRAMEWORK_COMPATIBILITY_MATRIX_FILE += $(DEVICE_PATH)/configs/vintf/device_framework_matrix.xml
 ODM_MANIFEST_SKUS := dne dnej dnep ne nep
 $(foreach sku, $(ODM_MANIFEST_SKUS), \
     $(eval ODM_MANIFEST_$(call to-upper,$(sku))_FILES := $(DEVICE_PATH)/configs/vintf/manifest_$(sku).xml))

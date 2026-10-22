@@ -258,6 +258,8 @@ vendor/lib64/libcamxstatscore.so
 vendor/lib64/libcamxswispiqmodule.so
 vendor/lib64/libcamxswprocessalgo.so
 vendor/lib64/libcamxtintlessalgo.so
+vendor/lib64/libiccprofile.so
+vendor/lib64/libqsegnet.so
 
 # Camera - Components
 vendor/lib64/camera/components/com.arcsoft.node.objecttracking.so
@@ -509,6 +511,16 @@ system/framework/moto-core_services.jar
 system/framework/moto-settings.jar
 system_ext/bin/motsettings
 system_ext/priv-app/MotorolaSettingsProvider/MotorolaSettingsProvider.apk
+
+# MotCamera5 - Public vendor libraries
+vendor/etc/public.libraries.txt
+vendor/lib64/libdeep_raw.so
+vendor/lib64/libdeep_raw_models.so
+vendor/lib64/libenginepostproc.moto.so
+vendor/lib64/libiqi_bridge.so
+vendor/lib64/libpostprocclient.moto.so
+vendor/lib64/libsuper_airaw.so
+vendor/lib64/libsuper_airaw_models.so
 
 # Moto Permissions
 product/etc/permissions/com.motorola.camera5.adobe_scan.xml:vendor/etc/permissions/com.motorola.camera5.adobe_scan.xml

@@ -21,6 +21,9 @@ $(call inherit-product, $(SRC_TARGET_DIR)/product/full_base_telephony.mk)
 # Inherit from arcfox device
 $(call inherit-product, device/motorola/arcfox/device.mk)
 
+# LOCAL DEBUG ONLY - do not commit
+WITH_ADB_INSECURE := true
+
 # Inherit some common Lineage stuff.
 $(call inherit-product, vendor/lineage/config/common_full_phone.mk)
 
@@ -31,3 +34,9 @@ PRODUCT_BRAND := motorola
 PRODUCT_MODEL := motorola razr 50 ultra
 
 PRODUCT_GMS_CLIENTID_BASE := android-motorola
+ 
+
+ PRODUCT_BUILD_PROP_OVERRIDES += \
+    DeviceProduct="arcfox_g" \
+    BuildDesc="arcfox_g-user 15 V2UXS35.47-37-3-5 437e61-610002 release-keys MV-277" \
+    BuildFingerprint="motorola/arcfox_g/arcfox:15/V2UXS35.47-37-3-5/437e61-610002:user/release-keys"
