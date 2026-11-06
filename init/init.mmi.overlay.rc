@@ -1,33 +1,6 @@
-
 # This is for Moto arc device init rc file
 
 import /vendor/etc/init/hw/init.vendor.st21nfc.rc
-
-on early-init
-    exec u:r:vendor_modprobe:s0 -- /vendor/bin/modprobe -r -d /vendor/lib/modules zram
-
-on late-init
-    exec u:r:vendor_modprobe:s0 -- /vendor/bin/modprobe -a -d /vendor/lib/modules moto_swap
-
-on fs
-    insmod /vendor/lib/modules/mmi_annotate.ko
-    insmod /vendor/lib/modules/mmi_info.ko
-    insmod /vendor/lib/modules/mmi_relay.ko
-    insmod /vendor/lib/modules/wl2868c.ko
-    insmod /vendor/lib/modules/sensors_class.ko
-    insmod /vendor/lib/modules/sx937x_multi.ko
-    insmod /vendor/lib/modules/touchscreen_mmi.ko
-    insmod /vendor/lib/modules/goodix_brl_mmi.ko
-    insmod /vendor/lib/modules/goodix_gt96x_mmi.ko
-    insmod /vendor/lib/modules/con_dfpar.ko
-    #zram wb
-    mount_all /vendor/etc/fstab.qcom.zram --early
-
-on post-fs && property:ro.boot.secure_hardware=0
-        write /proc/con_dfpar/con_dfpar_enable 1
-
-on post-fs
-    start vendor.copy_qc_cert
 
 on early-boot
     chown system system /dev/goodix_fp
@@ -38,31 +11,21 @@ on early-boot
     chown system system /sys/devices/platform/soc/1d84000.ufshc/ufshid/trigger
     chown system system /sys/devices/platform/soc/1d84000.ufshc/ufshid/color
 
-# Add for after-sales ois gyro cal
-    mkdir /mnt/vendor/persist/camera/gyro_compat 0770 vendor_tcmd camera
-# Create directory for wireless charge test in factory
-    mkdir /data/vendor/wlc 0775 vendor_tcmd system
-    chmod 0775  /mnt/vendor/persist/sensors
+    chmod 0775 /mnt/vendor/persist/sensors
     chown system system /mnt/vendor/persist/sensors/als_mpc_rawdata
     chmod 0664 /mnt/vendor/persist/sensors/als_mpc_rawdata
     chmod 0644 /mnt/vendor/persist/sensors/registry/registry/mxm1120_0.json.mxm1120_0_platform.fac_cal
-# change permission of backlight brightness for tcmd daemon
-    chmod 664 /sys/class/backlight/panel1-backlight/brightness
-
-    # for ghost log capture
-    chmod 0444 /dev/tp_tools
-
     # Disable bluetooth trigger kernel panic
     setprop persist.vendor.service.bdroid.ssrlvl 3
 
     write /sys/kernel/cnss/recovery 1
 
 on boot
-    # allow TCMD to access cci
+    # Camera CCI device permissions
     chmod 0660 /dev/cci_intf
     chown system camera /dev/cci_intf
 
-    # Touch game mode control
+    # Touchscreen permissions
     chown system system /sys/class/touchscreen/primary/rotate
     chmod 0660 /sys/class/touchscreen/primary/rotate
     chown system system /sys/class/touchscreen/primary/interpolation
@@ -77,29 +40,15 @@ on boot
     chmod 0660 /sys/class/touchscreen/secondary/gesture
     chown system system /sys/class/touchscreen/primary/sample
     chmod 0660 /sys/class/touchscreen/primary/sample
-    chown system system /sys/class/touchscreen/primary/log_trigger
-    chmod 0660 /sys/class/touchscreen/primary/log_trigger
     chown system system /sys/class/touchscreen/secondary/stowed
     chmod 0660 /sys/class/touchscreen/secondary/stowed
     chown system system /sys/class/touchscreen/secondary/pocket_mode
     chmod 0660 /sys/class/touchscreen/secondary/pocket_mode
-    chown vendor_tcmd system /sys/class/fts_touchscreen/fts_test/fts_test
 
-    #change vibrator test node file access permission
-    chmod 0660 /sys/class/qcom-haptics/enable_play
-    chown vendor_tcmd system /sys/class/qcom-haptics/enable_play
-
-    #bluetooth sar
+    # Bluetooth SAR
     write /data/vendor/radio/bluetooth_sar disable
     chmod 0644 /data/vendor/radio/bluetooth_sar
     chown radio /data/vendor/radio/bluetooth_sar
-
-    # max readyfor apps
-    setprop ro.vendor.config.max_readyfor_apps 4
-
-    # CLI touch factory test
-    chown vendor_tcmd system /proc/goodix_ts.0/auto_test
-    chown vendor_tcmd system /proc/goodix_ts.0/auto_test_result
 
     # for eSE provisioning
     setprop ro.vendor.oem.device ${ro.product.vendor.device}
@@ -112,87 +61,6 @@ on boot
     # Set cores group
     setprop ro.vendor.cpu_topology 0-2,3-6,7
 
-service vendor.netconfig /vendor/bin/vendor_netconfig
-    class main
-    user root
-    group root system
-    oneshot
-    disabled
-
-on boot && property:ro.bootmode=mot-factory
-    start vendor.netconfig
-
-on property:ro.bootmode=mot-factory
-    write /sys/class/leds/charging/brightness 10
-
-
-service vendor.start_dhrystone /vendor/bin/init.dhrystone.sh -d 300
-    class main
-    user root
-    group root system
-    oneshot
-    disabled
-
-service vendor.stop_dhrystone /vendor/bin/init.dhrystone.sh -s stop
-    class main
-    user root
-    group root system
-    oneshot
-    disabled
-
-on property:persist.vendor.dhrystone.status=0
-    start vendor.stop_dhrystone
-    start thermal-engine
-
-service vendor.mot_vsync_psd /vendor/bin/mot_vsync_psd
-    class late_start
-    user root
-
-service vendor.capsense_reset /vendor/bin/capsense_reset
-   class core
-   user system
-   group system input
-   disabled
-
-on property:persist.vendor.dhrystone.status=1
-    stop thermal-engine
-    start vendor.start_dhrystone
-
-service vendor.copy_qc_cert /vendor/bin/copy_qc_cert.sh
-    class main
-    user system
-    group root system
-    oneshot
-    disabled
-
-service vendor.mot_flip_count /vendor/bin/mot_flip_count
-   class core
-   user system
-   group system input
-   disabled
-
-service vendor.mmi-cap-sh /vendor/bin/init.mmi.cap.sh
-    class core
-    user root
-    oneshot
-
-service vendor.mmi-wls-sh /vendor/bin/init.mmi.wls.sh
-    class main
-    user root
-    group root system
-    oneshot
-    disabled
-
-service vendor.ultrasound_cal /vendor/bin/ultrasound_cal.sh -c
-    class main
-    user root
-    group system
-    oneshot
-    disabled
-
-on property:vendor.ultrasound.cal.action=start
-    start vendor.ultrasound_cal
-
 on property:ro.carrier=tmo
     setprop persist.vendor.audio.use_case.extend tmo
 
@@ -200,43 +68,6 @@ on property:ro.boot.radio=JPN
     setprop ro.boot.strongbox_support false
 
 on property:sys.boot_completed=1
-    start vendor.capsense_reset
-    start vendor.mot_flip_count
-    #change adsp pmic test command file access permission
-    chown vendor_tcmd system /sys/devices/platform/soc/soc:qcom,pmic_glink/soc:qcom,pmic_glink:mmi,qti-glink-charger/tcmd
-    chown vendor_tcmd system /sys/devices/platform/soc/soc:qcom,pmic_glink/soc:qcom,pmic_glink:mmi,qti-glink-charger/force_pmic_icl
-    chown vendor_tcmd system /sys/devices/platform/soc/soc:qcom,pmic_glink/soc:qcom,pmic_glink:mmi,qti-glink-charger/force_usb_suspend
-    chown vendor_tcmd system /sys/devices/platform/soc/soc:qcom,pmic_glink/soc:qcom,pmic_glink:mmi,qti-glink-charger/force_wls_en
-    chown vendor_tcmd system /sys/devices/platform/soc/soc:qcom,pmic_glink/soc:qcom,pmic_glink:mmi,qti-glink-charger/force_wls_curr_max
-    chown vendor_tcmd system /sys/devices/platform/soc/soc:qcom,pmic_glink/soc:qcom,pmic_glink:mmi,qti-glink-charger/force_wls_volt_max
-    chown vendor_tcmd system /sys/devices/platform/soc/soc:qcom,pmic_glink/soc:qcom,pmic_glink:mmi,qti-glink-charger/addr
-    chown vendor_tcmd system /sys/devices/platform/soc/soc:qcom,pmic_glink/soc:qcom,pmic_glink:mmi,qti-glink-charger/data
-    chown vendor_tcmd system /sys/module/bm_adsp_ulog/parameters/debug_enabled
-    chown vendor_tcmd system /sys/module/mmi_charger/parameters/factory_kill_disable
-    chmod 0660 /sys/devices/platform/soc/soc:qcom,pmic_glink/soc:qcom,pmic_glink:mmi,qti-glink-charger/tcmd
-    chmod 0660 /sys/devices/platform/soc/soc:qcom,pmic_glink/soc:qcom,pmic_glink:mmi,qti-glink-charger/force_pmic_icl
-    chmod 0660 /sys/devices/platform/soc/soc:qcom,pmic_glink/soc:qcom,pmic_glink:mmi,qti-glink-charger/force_usb_suspend
-    chmod 0660 /sys/devices/platform/soc/soc:qcom,pmic_glink/soc:qcom,pmic_glink:mmi,qti-glink-charger/force_wls_en
-    chmod 0660 /sys/devices/platform/soc/soc:qcom,pmic_glink/soc:qcom,pmic_glink:mmi,qti-glink-charger/force_wls_curr_max
-    chmod 0660 /sys/devices/platform/soc/soc:qcom,pmic_glink/soc:qcom,pmic_glink:mmi,qti-glink-charger/force_wls_volt_max
-    chmod 0660 /sys/devices/platform/soc/soc:qcom,pmic_glink/soc:qcom,pmic_glink:mmi,qti-glink-charger/addr
-    chmod 0660 /sys/devices/platform/soc/soc:qcom,pmic_glink/soc:qcom,pmic_glink:mmi,qti-glink-charger/data
-    chmod 0660 /sys/module/bm_adsp_ulog/parameters/debug_enabled
-    chmod 0660 /sys/module/mmi_charger/parameters/factory_kill_disable
-    # start wireless chip firmware upgrate
-    start vendor.mmi-wls-sh
-    #change flip battery charging test command file access permission
-    wait /sys/class/power_supply/charger/device/charger_suspend 4
-    chown vendor_tcmd system /sys/class/power_supply/charger/device/chg_en
-    chown vendor_tcmd system /sys/class/power_supply/charger/device/charger_suspend
-    chown vendor_tcmd system /sys/class/power_supply/charger/input_current_limit
-    chown vendor_tcmd system /sys/class/power_supply/charger/constant_charge_current
-
-    # Change force_charging_enable access mode and permission for tcmd
-    wait /sys/class/power_supply/battery/device/force_charging_enable 2
-    chmod 0664 /sys/class/power_supply/battery/device/force_charging_enable
-    chown vendor_tcmd system /sys/class/power_supply/battery/device/force_charging_enable
-
     # Set adaptive charging perms for HAL
     chown system system /sys/module/qpnp_adaptive_charge/parameters/upper_limit
     chown system system /sys/module/qpnp_adaptive_charge/parameters/lower_limit
@@ -260,12 +91,6 @@ on property:vendor.bluetooth.sar_state=connect
 on property:vendor.bluetooth.sar_state=disconnect
     write /data/vendor/radio/bluetooth_sar disconnect
 
-on property:persist.mot_bt.sar_state=connect
-    write /data/vendor/radio/bluetooth_sar connect
-
-on property:persist.mot_bt.sar_state=disconnect
-    write /data/vendor/radio/bluetooth_sar disconnect
-
 #update the high watermark by set efk value
 on property:vendor.post_boot.parsed=1
     setprop sys.sysctl.extra_free_kbytes ${sys.sysctl.extra_free_kbytes}
@@ -281,7 +106,7 @@ on property:sys.usb.current_limit=1
     write /sys/class/power_supply/battery/device/force_charger_suspend 1
 
 on property:sys.usb.current_limit=0
-   write /sys/class/power_supply/battery/device/force_charger_suspend 0
+    write /sys/class/power_supply/battery/device/force_charger_suspend 0
 
 # dynamic update vsync property
 on property:sys.display.pluggable_vsync_prioritized=1
@@ -289,7 +114,3 @@ on property:sys.display.pluggable_vsync_prioritized=1
 
 on property:sys.display.pluggable_vsync_prioritized=0
     setprop vendor.display.pluggable_vsync_prioritized 0
-
-on property:sys.boot_completed=1 && property:ro.vendor.build.motfactory=1
-    wait /sys/class/drm/card0-DSI-1/panelPcdCheck
-    chmod 0666 /sys/class/drm/card0-DSI-1/panelPcdCheck
