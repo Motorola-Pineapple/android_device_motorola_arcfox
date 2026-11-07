@@ -65,8 +65,10 @@
     <!-- Let the user pick what happens to apps on fold -->
     <bool name="config_fold_lock_behavior">true</bool>
 
-    <!-- Closing the lid puts the device to sleep -->
-    <bool name="config_lidControlsSleep">true</bool>
+    <!-- Don't let the lid switch force sleep: it does so with GO_TO_SLEEP_FLAG_NO_DOZE, which
+         keeps doze (and with it double tap to wake on the cover panel) off while folded.
+         Sleeping on fold is handled by config_deviceStatesOnWhichToSleep instead. -->
+    <bool name="config_lidControlsSleep">false</bool>
 
     <!-- The cover panel shows its own content -->
     <bool name="config_localDisplaysMirrorContent">false</bool>
@@ -184,6 +186,9 @@
     <!-- Doze -->
     <bool name="config_dozeAlwaysOnDisplayAvailable">true</bool>
     <bool name="config_dozeAlwaysOnEnabled">false</bool>
+
+    <!-- Type of the double tap sensor. Empty if double tap is not supported. -->
+    <string name="config_dozeDoubleTapSensorType" translatable="false">org.lineageos.sensor.double_tap</string>
 
     <!-- IMS -->
     <bool name="config_device_volte_available">true</bool>
