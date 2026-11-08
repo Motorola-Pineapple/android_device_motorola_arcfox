@@ -100,6 +100,11 @@ PRODUCT_PACKAGES += \
     hardware.sku.XT2557-2.prop \
     hardware.sku.XT2557-3.prop
 
+# Touch
+PRODUCT_COPY_FILES += \
+    $(LOCAL_PATH)/configs/idc/fts_ts.idc:$(TARGET_COPY_OUT_VENDOR)/usr/idc/fts_ts.idc \
+    $(LOCAL_PATH)/configs/idc/gdx_cli_0.idc:$(TARGET_COPY_OUT_VENDOR)/usr/idc/gdx_cli_0.idc
+
 # Soong namespaces
 PRODUCT_SOONG_NAMESPACES += $(LOCAL_PATH)
 
