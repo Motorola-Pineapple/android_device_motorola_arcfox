@@ -69,6 +69,11 @@ PRODUCT_PACKAGES += \
 $(call soong_config_set_bool,moto_sensors,single_tap,true)
 $(call soong_config_set_bool,moto_sensors,secondary_touchscreen,true)
 
+# Touch
+PRODUCT_COPY_FILES += \
+    $(LOCAL_PATH)/config/idc/fts_ts.idc:$(TARGET_COPY_OUT_VENDOR)/usr/idc/fts_ts.idc \
+    $(LOCAL_PATH)/config/idc/gdx_cli_0.idc:$(TARGET_COPY_OUT_VENDOR)/usr/idc/gdx_cli_0.idc
+
 # Soong namespaces
 PRODUCT_SOONG_NAMESPACES += $(LOCAL_PATH)
 
