@@ -1,0 +1,8 @@
+# Moto Camera and the CLI compat service read the lid props
+get_prop(priv_app, vendor_mot_cli_prop)
+get_prop(system_app, vendor_mot_cli_prop)
+get_prop(platform_app, vendor_mot_cli_prop)
+get_prop(system_server, vendor_mot_cli_prop)
+
+# The props come from /vendor/build.prop, which init loads as vendor_init
+set_prop(vendor_init, vendor_mot_cli_prop)

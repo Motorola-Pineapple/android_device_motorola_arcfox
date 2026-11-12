@@ -1,0 +1,3 @@
+# Moto CLI (cover display)
+ro.vendor.mot.hw.lid                 u:object_r:vendor_mot_cli_prop:s0 exact int
+ro.vendor.mot.hw.cli_density         u:object_r:vendor_mot_cli_prop:s0 exact int

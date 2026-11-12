@@ -59,6 +59,21 @@
         <item>6:3</item>
     </string-array>
 
+    <!-- Moto CLI compat: device state -> Motorola DEVICE_* value (stock arcfox states 0-6) -->
+    <integer-array name="config_motoCliDeviceStates" translatable="false">
+        <item>0</item> <!-- CLOSED_HALL -> CLOSED_HALL -->
+        <item>1</item> <!-- CLOSED -> CLOSED -->
+        <item>2</item> <!-- TENT -> TENT -->
+        <item>3</item> <!-- HALF_OPENED_QVD -> STAND -->
+        <item>4</item> <!-- HALF_OPENED_MAIN -> LAPTOP -->
+        <item>5</item> <!-- OPENED -> OPEN -->
+        <item>5</item> <!-- OPENED_HALL -> OPEN -->
+    </integer-array>
+
+    <!-- While open, the cover panel stays enabled as logical display 1 in its own display group
+         (see display_layout_configuration.xml); keep that group asleep unless woken. -->
+    <bool name="config_secondaryInternalDisplayGroupsStartAsleep">true</bool>
+
     <!-- The fold, as a horizontal line across the inner panel -->
     <string name="config_display_features" translatable="false">fold-[0,1320,1080,1320]</string>
 

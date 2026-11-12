@@ -1,0 +1,2 @@
+# Moto CLI (cover display) compat service, used by Moto Camera
+type moto_cli_service, app_api_service, system_server_service, service_manager_type;

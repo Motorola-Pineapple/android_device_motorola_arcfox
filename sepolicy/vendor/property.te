@@ -1,0 +1,2 @@
+# Moto CLI (cover display) props, readable by Moto Camera and system_server
+vendor_restricted_prop(vendor_mot_cli_prop)

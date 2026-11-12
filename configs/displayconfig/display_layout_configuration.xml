@@ -3,7 +3,48 @@
      SPDX-FileCopyrightText: The LineageOS Project
      SPDX-License-Identifier: Apache-2.0
 -->
+<!--
+     Inner panel: 4630947043778501763, cover panel: 4630947043778501764.
+
+     Open states (4-6) come first on purpose: logical IDs of non-default displays are handed out
+     per panel in the order listed here, and the cover must be logical display 1
+     (Display.CLI_DISPLAY), which Moto Camera expects for its flip features. While open, the cover
+     stays enabled in its own "cover" display group, which is kept asleep unless woken. It is
+     marked as the rear display, which makes it a presentation display (FLAG_PRESENTATION), so Moto
+     Camera can show its preview there, and destroys that content instead of moving it when the
+     phone folds.
+-->
 <layouts>
+    <layout>
+        <state>4</state>
+        <display enabled="true" defaultDisplay="true">
+            <address>4630947043778501763</address>
+        </display>
+        <display enabled="true" displayGroup="cover">
+            <address>4630947043778501764</address>
+            <position>rear</position>
+        </display>
+    </layout>
+    <layout>
+        <state>5</state>
+        <display enabled="true" defaultDisplay="true">
+            <address>4630947043778501763</address>
+        </display>
+        <display enabled="true" displayGroup="cover">
+            <address>4630947043778501764</address>
+            <position>rear</position>
+        </display>
+    </layout>
+    <layout>
+        <state>6</state>
+        <display enabled="true" defaultDisplay="true">
+            <address>4630947043778501763</address>
+        </display>
+        <display enabled="true" displayGroup="cover">
+            <address>4630947043778501764</address>
+            <position>rear</position>
+        </display>
+    </layout>
     <layout>
         <state>0</state>
         <display enabled="true" defaultDisplay="true">
@@ -38,33 +79,6 @@
         </display>
         <display enabled="false">
             <address>4630947043778501763</address>
-        </display>
-    </layout>
-    <layout>
-        <state>4</state>
-        <display enabled="true" defaultDisplay="true">
-            <address>4630947043778501763</address>
-        </display>
-        <display enabled="false">
-            <address>4630947043778501764</address>
-        </display>
-    </layout>
-    <layout>
-        <state>5</state>
-        <display enabled="true" defaultDisplay="true">
-            <address>4630947043778501763</address>
-        </display>
-        <display enabled="false">
-            <address>4630947043778501764</address>
-        </display>
-    </layout>
-    <layout>
-        <state>6</state>
-        <display enabled="true" defaultDisplay="true">
-            <address>4630947043778501763</address>
-        </display>
-        <display enabled="false">
-            <address>4630947043778501764</address>
         </display>
     </layout>
 </layouts>

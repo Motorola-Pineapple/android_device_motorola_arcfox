@@ -100,6 +100,11 @@ PRODUCT_VENDOR_PROPERTIES += \
     ro.vendor.sensors.back_light_compensate=true \
     ro.vendor.sensors.front_light_compensate=true
 
+# Moto CLI (cover display), used by Moto Camera flip features
+PRODUCT_VENDOR_PROPERTIES += \
+    ro.vendor.mot.hw.cli_density=360 \
+    ro.vendor.mot.hw.lid=1
+
 # Properties
 PRODUCT_PACKAGES += \
     hardware.sku.XT2451-1.prop \
