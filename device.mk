@@ -105,6 +105,11 @@ PRODUCT_VENDOR_PROPERTIES += \
     ro.vendor.mot.hw.cli_density=360 \
     ro.vendor.mot.hw.lid=1
 
+# Input: the cover panel sits on the half that flips over when folded, so the volume keys are
+# upside down relative to it. Swap volume up/down while it is the active display.
+PRODUCT_SYSTEM_PROPERTIES += \
+    ro.input.volume_keys_flipped_displays=local:4630947043778501764
+
 # Properties
 PRODUCT_PACKAGES += \
     hardware.sku.XT2451-1.prop \
