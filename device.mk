@@ -96,6 +96,7 @@ TARGET_SCREEN_DENSITY := 420
 
 # Sensors
 $(call soong_config_set_bool,moto_sensors,double_tap_secondary,true)
+$(call soong_config_set_bool,moto_sensors,single_tap,true)
 
 PRODUCT_COPY_FILES += \
     frameworks/native/data/etc/android.hardware.sensor.hinge_angle.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.sensor.hinge_angle.xml
