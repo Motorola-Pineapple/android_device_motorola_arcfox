@@ -110,6 +110,13 @@ PRODUCT_VENDOR_PROPERTIES += \
 PRODUCT_SYSTEM_PROPERTIES += \
     ro.input.volume_keys_flipped_displays=local:4630947043778501764
 
+# Cover mirroring (cover_display_mode): Moto Camera shows its own preview on the cover, behind
+# its own switch, so the framework leaves it alone. While open the cover sits upside down
+# relative to the inner panel (it is on the half that flips over), so turn what is mirrored.
+PRODUCT_SYSTEM_PROPERTIES += \
+    ro.cover_mirror.excluded_camera_packages=com.motorola.camera5 \
+    ro.cover_mirror.rotation=180
+
 # Properties
 PRODUCT_PACKAGES += \
     hardware.sku.XT2451-1.prop \
