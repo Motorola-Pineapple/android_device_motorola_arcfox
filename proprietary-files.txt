@@ -483,6 +483,9 @@ vendor/etc/display/qdcm_calib_data_mipi_mot_cmd_tm_1080x1272_363.json
 vendor/etc/display/qdcm_calib_data_mipi_mot_video_dummy_qhd.json
 vendor/etc/display/qdcm_merge_rules_mipi_mot_cmd_csot_1080p_dsc_667.json
 
+# Display (HDR)
+vendor/etc/hdr_tm_config.xml
+
 # Fingerprint
 vendor/bin/hw/android.hardware.biometrics.fingerprint-service.fpc
 vendor/etc/init/fingerprint-fpc.rc
