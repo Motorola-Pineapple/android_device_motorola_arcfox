@@ -5,6 +5,14 @@
 -->
 <compatibility-matrix version="9.0" type="framework">
     <hal format="aidl">
+        <name>com.motorola.hardware.biometric.fingerprint</name>
+        <version>3</version>
+        <interface>
+            <name>IMotoFpsNavigate</name>
+            <instance>default</instance>
+        </interface>
+    </hal>
+    <hal format="aidl">
         <name>vendor.arcsoft.hardware.camera.postproc</name>
         <version>2</version>
         <interface>

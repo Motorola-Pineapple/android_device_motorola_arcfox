@@ -1,0 +1,7 @@
+<manifest version="7.0" type="device">
+    <hal format="aidl">
+        <name>com.motorola.hardware.biometric.fingerprint</name>
+        <version>3</version>
+        <fqname>IMotoFpsNavigate/default</fqname>
+    </hal>
+</manifest>
