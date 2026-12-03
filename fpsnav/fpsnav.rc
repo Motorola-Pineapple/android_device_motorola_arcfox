@@ -1,0 +1,10 @@
+service vendor.fpsnav /vendor/bin/fpsnav
+    class late_start
+    user system
+    group system
+    oneshot
+    disabled
+
+# Navigation mode is lost whenever the fingerprint HAL restarts
+on property:init.svc.vendor.fingerprint-fpc=running
+    start vendor.fpsnav

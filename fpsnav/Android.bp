@@ -1,0 +1,17 @@
+//
+// SPDX-FileCopyrightText: The LineageOS Project
+// SPDX-License-Identifier: Apache-2.0
+//
+
+cc_binary {
+    name: "fpsnav",
+    vendor: true,
+    srcs: ["fpsnav.cpp"],
+    shared_libs: [
+        "//hardware/motorola:com.motorola.hardware.biometric.fingerprint-V3-ndk",
+        "libbase",
+        "libbinder_ndk",
+    ],
+    init_rc: ["fpsnav.rc"],
+    vintf_fragments: ["com.motorola.hardware.biometric.fingerprint.fpsnav.xml"],
+}

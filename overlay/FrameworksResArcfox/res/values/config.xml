@@ -223,6 +223,9 @@
     <!-- Navigation bar -->
     <bool name="config_showNavigationBar">true</bool>
 
+    <!-- Fingerprint navigation -->
+    <bool name="config_supportSystemNavigationKeys">true</bool>
+
     <!-- Haptics -->
     <integer name="config_defaultAlarmVibrationIntensity">3</integer>
     <integer name="config_defaultHapticFeedbackIntensity">3</integer>
