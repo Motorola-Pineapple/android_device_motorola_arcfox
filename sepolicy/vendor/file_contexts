@@ -1,0 +1,2 @@
+# Fingerprint navigation
+/vendor/bin/fpsnav                                          u:object_r:vendor_fpsnav_exec:s0

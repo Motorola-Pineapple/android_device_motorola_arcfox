@@ -1,0 +1,9 @@
+type vendor_fpsnav, domain;
+type vendor_fpsnav_exec, exec_type, vendor_file_type, file_type;
+
+init_daemon_domain(vendor_fpsnav)
+
+binder_use(vendor_fpsnav)
+binder_call(vendor_fpsnav, hal_fingerprint_default)
+
+allow vendor_fpsnav vendor_hal_moto_fingerprint_service:service_manager find;
