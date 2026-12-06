@@ -194,6 +194,16 @@
     <!-- Type of the single tap sensor. Empty if single tap is not supported. -->
     <string name="config_dozeTapSensorType" translatable="false">org.lineageos.sensor.single_tap</string>
 
+    <!-- Type of the ambient tap sensor per device posture: unknown, closed, half opened,
+         opened and flipped. -->
+    <string-array name="config_dozeTapSensorPostureMapping" translatable="false">
+        <item>org.lineageos.sensor.single_tap</item>
+        <item>org.lineageos.sensor.single_tap</item>
+        <item>org.lineageos.sensor.single_tap</item>
+        <item>org.lineageos.sensor.single_tap</item>
+        <item>org.lineageos.sensor.single_tap</item>
+    </string-array>
+
     <!-- IMS -->
     <bool name="config_device_volte_available">true</bool>
     <bool name="config_device_vt_available">true</bool>
