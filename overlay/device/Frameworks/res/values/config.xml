@@ -130,6 +130,16 @@
     <!-- Control whether the always on display mode is enabled by default. -->
     <bool name="config_dozeAlwaysOnEnabled">false</bool>
 
+    <!-- Type of the ambient tap sensor per device posture: unknown, closed, half opened,
+         opened and flipped. -->
+    <string-array name="config_dozeTapSensorPostureMapping" translatable="false">
+        <item>org.lineageos.sensor.single_tap</item>
+        <item>org.lineageos.sensor.single_tap</item>
+        <item>org.lineageos.sensor.single_tap</item>
+        <item>org.lineageos.sensor.single_tap</item>
+        <item>org.lineageos.sensor.single_tap</item>
+    </string-array>
+
     <!-- The bounding path of the cutout region of the main built-in display. -->
     <string name="config_mainBuiltInDisplayCutout" translatable="false">M -45,0 L 45,0 L 45,108 L -45,108 Z</string>
     
