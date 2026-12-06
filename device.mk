@@ -95,7 +95,7 @@ $(call soong_config_set,lineage_powershare,powershare_path,/sys/class/power_supp
 TARGET_SCREEN_DENSITY := 420
 
 # Sensors
-$(call soong_config_set_bool,moto_sensors,double_tap_secondary,true)
+$(call soong_config_set_bool,moto_sensors,secondary_touchscreen,true)
 $(call soong_config_set_bool,moto_sensors,single_tap,true)
 
 PRODUCT_COPY_FILES += \
