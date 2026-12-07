@@ -118,6 +118,10 @@ PRODUCT_PACKAGES += \
     hardware.sku.XT2557-2.prop \
     hardware.sku.XT2557-3.prop
 
+# Thermal
+PRODUCT_COPY_FILES += \
+    $(LOCAL_PATH)/configs/thermal-engine-arcfox-game-perf.conf:$(TARGET_COPY_OUT_VENDOR)/etc/thermal-engine-arcfox.conf
+
 # Touch
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/configs/idc/fts_ts.idc:$(TARGET_COPY_OUT_VENDOR)/usr/idc/fts_ts.idc \
