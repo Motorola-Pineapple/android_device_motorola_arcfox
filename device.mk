@@ -80,6 +80,7 @@ PRODUCT_PACKAGES += \
     SettingsProviderResArcfox \
     SettingsResArcfox \
     SystemUIResArcfox \
+    ThermalProfilesResArcfox \
     WifiResArcfox
 
 # Wi-Fi
@@ -118,6 +119,10 @@ PRODUCT_PACKAGES += \
     hardware.sku.XT2451-5.prop \
     hardware.sku.XT2557-2.prop \
     hardware.sku.XT2557-3.prop
+
+# Thermal
+PRODUCT_PACKAGES += \
+    ThermalProfiles
 
 # Touch
 PRODUCT_COPY_FILES += \
