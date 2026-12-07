@@ -465,6 +465,7 @@ vendor/etc/thermal-engine-arcfox-game-perf.conf
 vendor/etc/thermal-engine-arcfox-gb.conf
 vendor/etc/thermal-engine-arcfox-perf.conf
 vendor/etc/thermal-engine-arcfox-tmo.conf
+vendor/etc/thermal-engine-arcfox.conf
 vendor/etc/thermal-engine.conf
 
 # Charger Firmware
