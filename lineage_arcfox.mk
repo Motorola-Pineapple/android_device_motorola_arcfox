@@ -31,3 +31,8 @@ PRODUCT_BRAND := motorola
 PRODUCT_MODEL := motorola razr 50 ultra
 
 PRODUCT_GMS_CLIENTID_BASE := android-motorola
+
+PRODUCT_BUILD_PROP_OVERRIDES += \
+    DeviceProduct="arcfox_g" \
+    BuildDesc="arcfox_g-user 15 V2UXS35.47-37-3-5 437e61-610002 release-keys MV-277" \
+    BuildFingerprint="motorola/arcfox_g/arcfox:15/V2UXS35.47-37-3-5/437e61-610002:user/release-keys"
