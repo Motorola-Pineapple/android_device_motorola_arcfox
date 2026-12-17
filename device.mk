@@ -46,6 +46,23 @@ PRODUCT_COPY_FILES += \
 PRODUCT_PACKAGES += \
     init.mmi.overlay.rc
 
+# ODM SKU permissions
+$(foreach sku, dne dnej dnep ne nep, \
+    $(eval PRODUCT_COPY_FILES += \
+        frameworks/native/data/etc/android.hardware.nfc.ese.xml:$(TARGET_COPY_OUT_ODM)/etc/permissions/sku_$(sku)/android.hardware.nfc.ese.xml \
+        frameworks/native/data/etc/android.hardware.se.omapi.ese.xml:$(TARGET_COPY_OUT_ODM)/etc/permissions/sku_$(sku)/android.hardware.se.omapi.ese.xml))
+
+$(foreach sku, dne dnej ne, \
+    $(eval PRODUCT_COPY_FILES += \
+        $(LOCAL_PATH)/configs/permissions/unavail.android.hardware.sensor.barometer.xml:$(TARGET_COPY_OUT_ODM)/etc/permissions/sku_$(sku)/unavail.android.hardware.sensor.barometer.xml))
+
+PRODUCT_COPY_FILES += \
+    $(LOCAL_PATH)/configs/permissions/unavail.android.hardware.strongbox_keystore-thales.xml:$(TARGET_COPY_OUT_ODM)/etc/permissions/sku_dnej/unavail.android.hardware.strongbox_keystore-thales.xml
+
+$(foreach sku, dnep nep, \
+    $(eval PRODUCT_COPY_FILES += \
+        frameworks/native/data/etc/android.hardware.sensor.barometer.xml:$(TARGET_COPY_OUT_ODM)/etc/permissions/sku_$(sku)/android.hardware.sensor.barometer.xml))
+
 # Overlay
 PRODUCT_PACKAGES += \
     FrameworksResArcfox \
