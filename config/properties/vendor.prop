@@ -1,0 +1,26 @@
+# Audio
+vendor.audio.min.dr=5.9,5.1
+vendor.audio.max.dr=8.1,6.9
+vendor.audio.min.temp=20.0
+vendor.audio.max.temp=60.0
+vendor.audio.safe.resistance=7.0,6.0
+
+# Camera
+persist.vendor.camera.physical.num=8
+
+# Display
+ro.vendor.display.foss=1
+ro.vendor.display.paneltype=2
+ro.vendor.display.sensortype=2
+vendor.display.foss.config=1
+vendor.display.foss.config_path=/vendor/etc/display/FOSSConfig.xml
+
+# Fingerprint
+persist.vendor.qfp=true
+
+# Sensors
+persist.vendor.sensors.mot_tap=true
+ro.vendor.sensors.sns_offbody=false
+ro.vendor.sensors.front_light_compensate=true
+ro.vendor.sensors.back_light_compensate=true
+ro.vendor.sensors.glance_approach=false

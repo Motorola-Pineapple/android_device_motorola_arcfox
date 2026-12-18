@@ -26,6 +26,32 @@ TARGET_SCREEN_WIDTH := 1080
 # Screen
 TARGET_SCREEN_DENSITY := 420
 
+# Audio
+PRODUCT_COPY_FILES += \
+    $(LOCAL_PATH)/config/audio/audio_policy_configuration.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio/sku_cliffs/audio_policy_configuration.xml \
+    $(LOCAL_PATH)/config/audio/bluetooth_qti_audio_policy_configuration.xml:$(TARGET_COPY_OUT_VENDOR)/etc/bluetooth_qti_audio_policy_configuration.xml \
+    $(LOCAL_PATH)/config/audio/mixer_paths_cliffs_mtp.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio/sku_cliffs/mixer_paths_cliffs_mtp.xml \
+    $(LOCAL_PATH)/config/audio/resourcemanager_cliffs_mtp.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio/sku_cliffs/resourcemanager_cliffs_mtp.xml \
+    $(LOCAL_PATH)/config/audio/audio_ext_spkr.conf:$(TARGET_COPY_OUT_VENDOR)/etc/audio_ext_spkr.conf \
+    $(LOCAL_PATH)/config/audio/usecaseKvManager.xml:$(TARGET_COPY_OUT_VENDOR)/etc/usecaseKvManager.xml
+
+# Sensors
+PRODUCT_COPY_FILES += \
+    frameworks/native/data/etc/android.hardware.sensor.hinge_angle.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.sensor.hinge_angle.xml
+
+# VINTF
+ODM_MANIFEST_SKUS += dne dnej dnep ne nep
+ODM_MANIFEST_DNE_FILES := $(LOCAL_PATH)/config/vintf/sku/manifest_dne.xml
+ODM_MANIFEST_DNEJ_FILES := $(LOCAL_PATH)/config/vintf/sku/manifest_dnej.xml
+ODM_MANIFEST_DNEP_FILES := $(LOCAL_PATH)/config/vintf/sku/manifest_dnep.xml
+ODM_MANIFEST_NEP_FILES := $(LOCAL_PATH)/config/vintf/sku/manifest_nep.xml
+ODM_MANIFEST_NE_FILES := $(LOCAL_PATH)/config/vintf/sku/manifest_ne.xml
+
+
+# Init
+PRODUCT_PACKAGES += \
+    init.mmi.overlay.rc
+
 # Soong namespaces
 PRODUCT_SOONG_NAMESPACES += $(LOCAL_PATH)
 
