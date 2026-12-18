@@ -1,0 +1,6 @@
+# eUICC
+masterclear.allow_retain_esim_profiles_after_fdr=true
+ro.telephony.esim_slot_id=1
+
+# SKU specific properties
+import /product/etc/hardware.sku.${ro.boot.hardware.sku}.prop
