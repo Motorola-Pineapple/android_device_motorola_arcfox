@@ -52,6 +52,13 @@ ODM_MANIFEST_NE_FILES := $(LOCAL_PATH)/config/vintf/sku/manifest_ne.xml
 PRODUCT_PACKAGES += \
     init.mmi.overlay.rc
 
+# Overlay
+PRODUCT_PACKAGES += \
+    FrameworksResDevice \
+    LineageSystemUIResDevice \
+    SettingsResDevice \
+    SystemUIResDevice
+
 # Soong namespaces
 PRODUCT_SOONG_NAMESPACES += $(LOCAL_PATH)
 

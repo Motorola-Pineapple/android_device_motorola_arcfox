@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <!-- Location on the screen of the center of the physical power button. -->
+    <dimen name="physical_power_button_center_screen_location_y">960px</dimen>
+
+    <!-- Microns/ums (1000 um = 1mm) per pixel for the given device. -->
+    <item format="float" name="pixel_pitch" type="dimen">38.0</item>
+
+    <!-- Padding of the rounded corner content -->
+    <dimen name="rounded_corner_content_padding">27px</dimen>
+
+    <!-- Margin from the bottom of the screen to the keyguard indication text -->
+    <dimen name="keyguard_indication_margin_bottom">16dip</dimen>
+
+    <!-- QQS tiles go below the taller of this and the status bar. Without a cutout
+         in the way, the status bar follows status_bar_height_default. -->
+    <dimen name="large_screen_shade_header_height">28dp</dimen>
+</resources>
