@@ -52,6 +52,17 @@ ODM_MANIFEST_NE_FILES := $(LOCAL_PATH)/configs/vintf/sku/manifest_ne.xml
 PRODUCT_PACKAGES += \
     init.mmi.overlay.rc
 
+# Overlay
+PRODUCT_PACKAGES += \
+    FrameworksResDevice \
+    LineageSystemUIResDevice \
+    SettingsResDevice \
+    SystemUIResDevice
+
+# Shipping API Level
+BOARD_SHIPPING_API_LEVEL := 202404
+PRODUCT_SHIPPING_API_LEVEL := 35
+
 # Soong namespaces
 PRODUCT_SOONG_NAMESPACES += $(LOCAL_PATH)
 
