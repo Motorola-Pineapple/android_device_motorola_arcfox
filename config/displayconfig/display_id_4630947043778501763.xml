@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<displayConfiguration>
+    <name>Inner Display</name>
+    <highBrightnessMode enabled="false">
+        <transitionPoint>0.8582677</transitionPoint>
+        <minimumLux>10000</minimumLux>
+        <timing>
+            <timeWindowSecs>1800</timeWindowSecs>
+            <timeMaxSecs>300</timeMaxSecs>
+            <timeMinSecs>60</timeMinSecs>
+        </timing>
+        <allowInLowPowerMode>false</allowInLowPowerMode>
+        <minimumHdrPercentOfScreen>0.2</minimumHdrPercentOfScreen>
+        <sdrHdrRatioMap>
+            <point><sdrNits>3</sdrNits><hdrRatio>8.0</hdrRatio></point>
+            <point><sdrNits>64</sdrNits><hdrRatio>8.0</hdrRatio></point>
+            <point><sdrNits>105</sdrNits><hdrRatio>7.0</hdrRatio></point>
+            <point><sdrNits>192</sdrNits><hdrRatio>5.0</hdrRatio></point>
+            <point><sdrNits>300</sdrNits><hdrRatio>4.0</hdrRatio></point>
+            <point><sdrNits>412</sdrNits><hdrRatio>3.6</hdrRatio></point>
+            <point><sdrNits>500</sdrNits><hdrRatio>3.0</hdrRatio></point>
+            <point><sdrNits>700</sdrNits><hdrRatio>2.14</hdrRatio></point>
+            <point><sdrNits>1000</sdrNits><hdrRatio>1.5</hdrRatio></point>
+            <point><sdrNits>1500</sdrNits><hdrRatio>1.0</hdrRatio></point>
+        </sdrHdrRatioMap>
+    </highBrightnessMode>
+    <autoBrightness enabled="true">
+    </autoBrightness>
+    <lightSensor>
+        <type>android.sensor.light</type>
+    </lightSensor>
+</displayConfiguration>

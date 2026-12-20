@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<layouts>
+    <layout>
+        <state>0</state>
+        <display enabled="true" defaultDisplay="true">
+            <address>4630947043778501764</address>
+        </display>
+        <display enabled="false">
+            <address>4630947043778501763</address>
+        </display>
+    </layout>
+    <layout>
+        <state>1</state>
+        <display enabled="true" defaultDisplay="true">
+            <address>4630947043778501764</address>
+        </display>
+        <display enabled="false">
+            <address>4630947043778501763</address>
+        </display>
+    </layout>
+    <layout>
+        <state>2</state>
+        <display enabled="true" defaultDisplay="true">
+            <address>4630947043778501764</address>
+        </display>
+        <display enabled="false">
+            <address>4630947043778501763</address>
+        </display>
+    </layout>
+    <layout>
+        <state>3</state>
+        <display enabled="true" defaultDisplay="true">
+            <address>4630947043778501764</address>
+        </display>
+        <display enabled="false">
+            <address>4630947043778501763</address>
+        </display>
+    </layout>
+    <layout>
+        <state>4</state>
+        <display enabled="true" defaultDisplay="true">
+            <address>4630947043778501763</address>
+        </display>
+        <display enabled="false">
+            <address>4630947043778501764</address>
+        </display>
+    </layout>
+    <layout>
+        <state>5</state>
+        <display enabled="true" defaultDisplay="true">
+            <address>4630947043778501763</address>
+        </display>
+        <display enabled="false">
+            <address>4630947043778501764</address>
+        </display>
+    </layout>
+    <layout>
+        <state>6</state>
+        <display enabled="true" defaultDisplay="true">
+            <address>4630947043778501763</address>
+        </display>
+        <display enabled="false">
+            <address>4630947043778501764</address>
+        </display>
+    </layout>
+</layouts>
