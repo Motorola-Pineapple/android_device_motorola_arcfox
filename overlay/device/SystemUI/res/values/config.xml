@@ -11,4 +11,16 @@
 
     <!-- Whether the device can enter the DOZE_SUSPEND display state -->
     <bool name="doze_suspend_display_state_supported">true</bool>
+
+    <!-- The proximity sensor always reads near with the lid closed, which drops every doze pulse
+         as "in pocket". Leave the closed posture without one. -->
+    <string-array name="proximity_sensor_posture_mapping" translatable="false">
+        <item>android.sensor.proximity</item> <!-- UNKNOWN -->
+        <item></item> <!-- CLOSED -->
+        <item>android.sensor.proximity</item> <!-- HALF_OPENED -->
+        <item>android.sensor.proximity</item> <!-- OPENED -->
+    </string-array>
+
+    <!-- The sensor reports 0 when near and 5 when far -->
+    <item name="proximity_sensor_threshold" format="float" type="dimen">5.0</item>
 </resources>
